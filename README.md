@@ -1,6 +1,6 @@
 # Pax Ferrum Database
 
-Ce dossier est le **modèle local du dépôt indépendant** [vador03/Pax-Ferrum-Database](https://github.com/vador03/Pax-Ferrum-Database). Le dépôt distant était vide lors de la mise en place. Aucun véhicule de démonstration n'est publié ici.
+Ce dossier est le **modèle local du dépôt indépendant** [vador03/Pax-Ferrum-Database](https://github.com/vador03/Pax-Ferrum-Database). 
 
 ## Format à utiliser
 
