@@ -1,0 +1,53 @@
+{
+  "id": "conqueror_2",
+  "name": "Conqueror 2",
+  "era": "earlywar",
+  "category": null,
+  "manufacturer_id": "spri",
+  "base_cost": 15430,
+  "production_status": null,
+  "access": [
+    {
+      "nation_id": "fib",
+      "type": "unspecified"
+    }
+  ],
+  "rpg_stats": {
+    "hp": 52,
+    "armor": 33,
+    "mobility": 39,
+    "damage": 5,
+    "penetration": 47,
+    "accuracy": 354,
+    "vision": 214,
+    "concealment": 45,
+    "evasion": 17
+  },
+  "technical": {
+    "weight_tons": 10.94,
+    "dimensions": {
+      "length_m": 4.32,
+      "width_m": 2.51,
+      "height_m": 1.89
+    },
+    "armament": {
+      "name": "75x328mm Cannon",
+      "caliber_mm": 75,
+      "muzzle_velocity_ms": 580,
+      "kinetic_energy_mj": 1.2,
+      "penetration_mm": 91
+    },
+    "powertrain": {
+      "horsepower": 364,
+      "power_to_weight": 33.3,
+      "max_speed_kmh": 57
+    },
+    "crew": 5,
+    "fuel_capacity_l": 126,
+    "ground_pressure_kg_cm2": 2.66,
+    "armor_mass_tons": 6.02
+  },
+  "image": null,
+  "gif": null,
+  "description": null
+}

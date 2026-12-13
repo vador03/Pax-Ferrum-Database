@@ -1,1 +1,27 @@
-{"version":"0.2.0","schemaVersion":"1.0.0","vehicles":["vehicles/spr_bt.json"],"nations":["nations/fib.json"],"manufacturers":["manufacturers/spri.json"],"eras":["eras/eras.json"],"balance":["balance/default.json"],"assets":[]}
+{
+  "version": "0.3.0",
+  "schemaVersion": "1.0.0",
+  "vehicles": [
+    "vehicles/spr_bt.json",
+    "vehicles/spr_m12_40.json",
+    "vehicles/conqueror_1.json",
+    "vehicles/conqueror_2.json",
+    "vehicles/spr_1_c_30mm.json",
+    "vehicles/sab_5a.json"
+  ],
+  "nations": [
+    "nations/fib.json",
+    "nations/frca.json"
+  ],
+  "manufacturers": [
+    "manufacturers/spri.json",
+    "manufacturers/sab.json"
+  ],
+  "eras": [
+    "eras/eras.json"
+  ],
+  "balance": [
+    "balance/default.json"
+  ],
+  "assets": []
+}

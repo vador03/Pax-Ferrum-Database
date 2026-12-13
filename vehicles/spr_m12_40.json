@@ -1,0 +1,62 @@
+{
+  "id": "spr_m12_40",
+  "name": "SPR M12-40",
+  "era": "earlywar",
+  "category": null,
+  "manufacturer_id": "spri",
+  "base_cost": 16460,
+  "production_status": null,
+  "access": [
+    {
+      "nation_id": "fib",
+      "type": "unspecified"
+    }
+  ],
+  "rpg_stats": {
+    "hp": 44,
+    "armor": 28,
+    "mobility": 90,
+    "damage": 1,
+    "penetration": 29,
+    "accuracy": 422,
+    "vision": 204,
+    "concealment": 53,
+    "evasion": 47
+  },
+  "technical": {
+    "weight_tons": 9.14,
+    "dimensions": {
+      "length_m": 4.72,
+      "width_m": 2.25,
+      "height_m": 2.09
+    },
+    "armament": [
+      {
+        "name": "37x251mm Cannon",
+        "caliber_mm": 37,
+        "muzzle_velocity_ms": 728,
+        "kinetic_energy_mj": 0.2,
+        "penetration_mm": 59
+      },
+      {
+        "name": "20x30mm Cannon",
+        "caliber_mm": 20,
+        "muzzle_velocity_ms": 469,
+        "kinetic_energy_mj": 0,
+        "penetration_mm": 16
+      }
+    ],
+    "powertrain": {
+      "horsepower": 290,
+      "power_to_weight": 31.8,
+      "max_speed_kmh": 56
+    },
+    "crew": 4,
+    "fuel_capacity_l": 162,
+    "ground_pressure_kg_cm2": 0.67,
+    "armor_mass_tons": 4.69
+  },
+  "image": null,
+  "gif": null,
+  "description": null
+}
