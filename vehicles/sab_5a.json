@@ -1,0 +1,62 @@
+{
+  "id": "sab_5a",
+  "name": "SAB - 5A",
+  "era": "interwar",
+  "category": null,
+  "manufacturer_id": "sab",
+  "base_cost": 18800,
+  "production_status": null,
+  "access": [
+    {
+      "nation_id": "frca",
+      "type": "unspecified"
+    }
+  ],
+  "rpg_stats": {
+    "hp": 133,
+    "armor": 39,
+    "mobility": 53,
+    "damage": 4,
+    "penetration": 32,
+    "accuracy": 301,
+    "vision": 259,
+    "concealment": 29,
+    "evasion": 15
+  },
+  "technical": {
+    "weight_tons": 16.79,
+    "dimensions": {
+      "length_m": 6.95,
+      "width_m": 2.98,
+      "height_m": 2.65
+    },
+    "armament": [
+      {
+        "name": "75x230mm Cannon",
+        "caliber_mm": 75,
+        "muzzle_velocity_ms": 484,
+        "kinetic_energy_mj": 0.8,
+        "penetration_mm": 61
+      },
+      {
+        "name": "8x30mm Cannon",
+        "caliber_mm": 8,
+        "muzzle_velocity_ms": 626,
+        "kinetic_energy_mj": 0,
+        "penetration_mm": 8
+      }
+    ],
+    "powertrain": {
+      "horsepower": 344,
+      "power_to_weight": 20.5,
+      "max_speed_kmh": 25
+    },
+    "crew": 5,
+    "fuel_capacity_l": 906,
+    "ground_pressure_kg_cm2": 0.3,
+    "armor_mass_tons": 8.24
+  },
+  "image": null,
+  "gif": null,
+  "description": null
+}

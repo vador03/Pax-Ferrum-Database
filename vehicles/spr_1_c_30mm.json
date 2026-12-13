@@ -1,0 +1,53 @@
+{
+  "id": "spr_1_c_30mm",
+  "name": "SPR-1 C 30mm",
+  "era": "interwar",
+  "category": null,
+  "manufacturer_id": "spri",
+  "base_cost": 9360,
+  "production_status": null,
+  "access": [
+    {
+      "nation_id": "fib",
+      "type": "unspecified"
+    }
+  ],
+  "rpg_stats": {
+    "hp": 16,
+    "armor": 14,
+    "mobility": 34,
+    "damage": 1,
+    "penetration": 19,
+    "accuracy": 401,
+    "vision": 163,
+    "concealment": 76,
+    "evasion": 25
+  },
+  "technical": {
+    "weight_tons": 4.9,
+    "dimensions": {
+      "length_m": 3.15,
+      "width_m": 1.88,
+      "height_m": 1.69
+    },
+    "armament": {
+      "name": "30x255mm Cannon",
+      "caliber_mm": 30,
+      "muzzle_velocity_ms": 705,
+      "kinetic_energy_mj": 0.1,
+      "penetration_mm": 39
+    },
+    "powertrain": {
+      "horsepower": 142,
+      "power_to_weight": 29.1,
+      "max_speed_kmh": 30
+    },
+    "crew": 2,
+    "fuel_capacity_l": 166,
+    "ground_pressure_kg_cm2": 1.19,
+    "armor_mass_tons": 2.25
+  },
+  "image": null,
+  "gif": null,
+  "description": null
+}
