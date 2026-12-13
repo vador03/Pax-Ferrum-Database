@@ -1,0 +1,53 @@
+{
+  "id": "spr_bt",
+  "name": "SPR-BT",
+  "era": "earlywar",
+  "category": null,
+  "manufacturer_id": "spri",
+  "base_cost": 16710,
+  "production_status": null,
+  "access": [
+    {
+      "nation_id": "fib",
+      "type": "unspecified"
+    }
+  ],
+  "rpg_stats": {
+    "hp": 55,
+    "armor": 30,
+    "mobility": 99,
+    "damage": 1,
+    "penetration": 28,
+    "accuracy": 407,
+    "vision": 181,
+    "concealment": 48,
+    "evasion": 47
+  },
+  "technical": {
+    "weight_tons": 10.11,
+    "dimensions": {
+      "length_m": 5.69,
+      "width_m": 2.23,
+      "height_m": 2.01
+    },
+    "armament": {
+      "name": "37x260mm Cannon",
+      "caliber_mm": 37,
+      "muzzle_velocity_ms": 705,
+      "kinetic_energy_mj": 0.2,
+      "penetration_mm": 56
+    },
+    "powertrain": {
+      "horsepower": 324,
+      "power_to_weight": 32.1,
+      "max_speed_kmh": 56
+    },
+    "crew": 2,
+    "fuel_capacity_l": 147,
+    "ground_pressure_kg_cm2": 0.61,
+    "armor_mass_tons": 5.19
+  },
+  "image": null,
+  "gif": null,
+  "description": null
+}

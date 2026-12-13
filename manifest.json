@@ -1,1 +1,1 @@
-{"version":"0.1.0-empty","schemaVersion":"1.0.0","vehicles":[],"nations":[],"manufacturers":[],"eras":["eras/eras.json"],"balance":["balance/default.json"],"assets":[]}
+{"version":"0.2.0","schemaVersion":"1.0.0","vehicles":["vehicles/spr_bt.json"],"nations":["nations/fib.json"],"manufacturers":["manufacturers/spri.json"],"eras":["eras/eras.json"],"balance":["balance/default.json"],"assets":[]}
