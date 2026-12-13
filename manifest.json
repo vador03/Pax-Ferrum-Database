@@ -23,5 +23,7 @@
   "balance": [
     "balance/default.json"
   ],
-  "assets": []
+  "assets": [
+    "assets/flags/FIB.png"
+  ]
 }
