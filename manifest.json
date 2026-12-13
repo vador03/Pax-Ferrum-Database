@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "schemaVersion": "1.0.0",
   "vehicles": [
     "vehicles/spr_bt.json",
@@ -23,5 +23,7 @@
   "balance": [
     "balance/default.json"
   ],
-  "assets": []
+  "assets": [
+    "assets/flags/FIB.png"
+  ]
 }
